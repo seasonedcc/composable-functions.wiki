@@ -1,5 +1,3 @@
-# Migrating from domain-functions
-
 If you are coming from `domain-functions`, you will find that `composable-functions` is a more flexible and powerful and better typed library.
 This document will guide you through the migration process.
 
